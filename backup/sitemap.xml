@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+           xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
+           xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
+           xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+    <url>
+        <loc>https://www.tyozy.com/</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+
+
+
+
+
+
+    <url>
+        <loc>https://www.tyozy.com/reviews/apartment-moving-opiskelija/</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+
+    <url>
+        <loc>https://www.tyozy.com/reviews/apartment-moving-ylojarvi/</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+
+    <url>
+        <loc>https://www.tyozy.com/reviews/hervanta-mikontalo-move-out-cleaninig-tampere/</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+
+    <url>
+        <loc>https://www.tyozy.com/reviews/keskustori-move-out-cleaning-tampere/</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+
+
+
+
+
+    <url>
+        <loc>https://www.tyozy.com/tyozy-homepage-tampere.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/tyozy-homepage-helsinki.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/tyozy-homepage-jyväskylä.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/tyozy-homepage-oulu.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/tyozy-homepage-turku.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/tyozy-homepage-espoo.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/tyozy-homepage-vantaa.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/tyozy-homepage-vaasa.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/tyozy-homepage-kuusamo.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+
+
+
+
+
+
+
+    <url>
+        <loc>https://www.tyozy.com/moving-services-tampere.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/moving-services-helsinki.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/moving-services-jyväskylä.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/moving-services-oulu.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/moving-services-turku.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/moving-services-espoo.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/moving-services-vantaa.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/moving-services-vaasa.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/moving-services-kuusamo.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+
+
+
+
+
+
+    <url>
+        <loc>https://www.tyozy.com/cleaning-services-tampere.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/cleaning-services-helsinki.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/cleaning-services-jyväskylä.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/cleaning-services-oulu.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/cleaning-services-turku.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/cleaning-services-espoo.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/cleaning-services-vantaa.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/cleaning-services-vaasa.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://www.tyozy.com/cleaning-services-kuusamo.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+
+
+
+    <url>
+        <loc>https://www.tyozy.com/laundry.html</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+
+
+    <url>
+        <loc>https://www.tyozy.com/tampere-juhannus/</loc>
+        <priority>1.0</priority>
+        <changefreq>daily</changefreq>
+    </url>
+
+</urlset>

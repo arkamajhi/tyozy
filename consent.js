@@ -29,3 +29,18 @@
   function init(){link();var v=get();if(v==='yes')load();else if(v!=='no')bar()}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
+/* conversion events: only reach analytics if the visitor accepted (gtag/clarity exist only then) */
+(function(){
+  function ev(n,p){try{if(typeof window.gtag==='function')window.gtag('event',n,p||{});if(typeof window.clarity==='function')window.clarity('event',n)}catch(e){}}
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a,button');if(!a)return;
+    var h=a.getAttribute('href')||'',id=a.id||'';
+    if(h.indexOf('tel:')===0)ev('contact_call',{method:'phone'});
+    else if(h.indexOf('wa.me')>-1)ev('contact_whatsapp',{method:'whatsapp'});
+    else if(h.indexOf('mailto:')===0)ev('contact_email',{method:'email'});
+    else if(/(quote|tarjouspyynto)\/(index\.html)?(\?|$)/.test(h))ev('quote_click',{});
+    else if(id==='wa'||id==='vwa'){ev('generate_lead',{method:'whatsapp_form'})}
+    else if(id==='em'||id==='vem'){ev('generate_lead',{method:'email_form'})}
+    else if(h.indexOf('maps.app.goo.gl')>-1)ev('review_click',{});
+  },true);
+})();

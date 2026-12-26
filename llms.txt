@@ -1,0 +1,56 @@
+# Tyozy
+
+> Tyozy is a moving and apartment cleaning company in Tampere, Finland. It serves Tampere and Pirkanmaa and is open 24/7. Prices are fixed by flat size or charged by the hour. Customers can call, use WhatsApp or ask for a quote.
+
+Business ID 3549202-5. Phone +358 44 931 8824. Email tyozyoy@gmail.com. Languages: Finnish and English. Rated 4.8 on Google from 45 reviews.
+
+## Services and prices (prices include VAT 25.5% for private customers)
+
+- Move-out and apartment cleaning, fixed price by flat size: 0–25 m² €200, 25–35 m² €250, 35–45 m² €300, 45–55 m² €350. Oven, fridge and freezer inside, and kitchen cabinets inside are included. Windows are an add-on priced before the work starts.
+- Moving, "from" prices by flat size: 0–25 m² from €300, 25–35 m² from €350, 35–45 m² from €400, 45–55 m² from €450.
+- Hourly cleaning: one-time €55 per hour, weekly €50 per hour, minimum billing 2 hours.
+- Hourly moving: driver and van €90 per hour, with 1 helper €120, with 2 helpers €135, with 3 helpers €150 per hour. The driver also helps carry.
+
+## Key pages (English)
+
+- [Home](https://www.tyozy.com/)
+- [Moving](https://www.tyozy.com/moving/)
+- [Cleaning](https://www.tyozy.com/cleaning/)
+- [Prices](https://www.tyozy.com/prices/)
+- [Get a quote](https://www.tyozy.com/quote/)
+- [Latest completed works](https://www.tyozy.com/reviews/)
+- [Customer reviews](https://www.tyozy.com/tyozy-reviews/)
+- [Areas we serve](https://www.tyozy.com/areas/)
+- [About](https://www.tyozy.com/about/)
+- [Privacy](https://www.tyozy.com/privacy/)
+- [Terms](https://www.tyozy.com/terms/)
+
+## Pages in Finnish (Suomeksi)
+
+- [Etusivu](https://www.tyozy.com/fi/)
+- [Muutto](https://www.tyozy.com/fi/muutto/)
+- [Siivous](https://www.tyozy.com/fi/siivous/)
+- [Hinnat](https://www.tyozy.com/fi/hinnat/)
+- [Pyydä tarjous](https://www.tyozy.com/fi/tarjouspyynto/)
+- [Viimeisimmät työt](https://www.tyozy.com/fi/viimeisimmat-tyot/)
+- [Arvostelut](https://www.tyozy.com/fi/arvostelut/)
+- [Palvelualueet](https://www.tyozy.com/fi/alueet/)
+
+## Contact
+
+- Phone: +358449318824
+- WhatsApp: https://wa.me/358449318824 (replies within 15 minutes, 24/7)
+- Email: tyozyoy@gmail.com
+- Google Maps: https://maps.app.goo.gl/QiCiZBKhSPorxC4KA
+
+## Optional
+
+- [Sitemap](https://www.tyozy.com/sitemap.xml)
+
+## Request a quote (for agents)
+- Page: https://www.tyozy.com/quote/ (Finnish: https://www.tyozy.com/fi/tarjouspyynto/)
+- The form can be pre-filled with URL parameters: service (moving, cleaning, both, other), size (0 to 4, or 25-35), name, contact, from, to, date (YYYY-MM-DD), details.
+  Example: https://www.tyozy.com/quote/?service=cleaning&size=1&contact=040123456&details=2-room%20flat%2C%20move-out%20cleaning
+- The form only prepares a message. The visitor sends it by WhatsApp (https://wa.me/358449318824) or email (tyozyoy@gmail.com). Please ask the visitor before sending anything for them.
+- On this page, WebMCP tools get_prices and prepare_quote_request are available in browsers that support them.
+- Phone: +358 44 931 8824 (open 24/7). WhatsApp replies usually within 15 minutes.
